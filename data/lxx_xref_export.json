@@ -1,0 +1,193 @@
+{
+  "phase": "Phase 2 — LXX Cross-Reference System",
+  "summary": {
+    "total_variants": 9,
+    "by_impact_level": {
+      "CRITICAL": 5,
+      "SIGNIFICANT": 3,
+      "MINOR": 1,
+      "NEUTRAL": 0
+    },
+    "total_theological_terms": 8,
+    "nt_connected_variants": 7
+  },
+  "corruption_report": {
+    "title": "LXX Doctrinal Corruption Analysis",
+    "critical_variants": 5,
+    "significant_variants": 3,
+    "corrupting_terms": [
+      "Psyche",
+      "Hades"
+    ],
+    "major_corruptions_introduced": [
+      {
+        "corruption": "Immortal Soul Doctrine",
+        "mechanism": "psyche (LXX Gen 2:7) read through Platonic lens",
+        "hebrew_truth": "Nephesh = whole mortal being, not immortal soul"
+      },
+      {
+        "corruption": "Eternal Hell / Torment",
+        "mechanism": "hades (LXX for Sheol) imported Greek torture concept; aionios read as 'endless' always",
+        "hebrew_truth": "Sheol = unconscious realm of dead; olam = age-lasting"
+      },
+      {
+        "corruption": "Trinity (partial contribution)",
+        "mechanism": "logos/pneuma/theos in Greek philosophical environment led to Trinitarian speculation",
+        "hebrew_truth": "God is ONE (Deut 6:4); Word and Spirit are God's own expression"
+      },
+      {
+        "corruption": "Weakened Watcher Narrative",
+        "mechanism": "Some LXX manuscripts soften Gen 6 angelic interpretation",
+        "hebrew_truth": "Sons of God = angels (Job 1:6); Watcher narrative is real"
+      }
+    ],
+    "positive_lxx_contributions": [
+      "Preserved 'angels of God' in Gen 6:2 — supporting Watcher interpretation",
+      "Preserved 'pierced' reading in Ps 22:16 (supported by DSS)",
+      "Made Hebrew scriptures accessible to Greek-speaking world",
+      "NT authors used LXX — showing God works through translations",
+      "Preserved theological terms that aided Messianic understanding"
+    ]
+  },
+  "variants": [
+    {
+      "reference": "Isaiah 7:14",
+      "mt_text": "The young woman (almah) will conceive and give birth to a son.",
+      "lxx_text": "The virgin (parthenos) will conceive and give birth to a son.",
+      "impact": "CRITICAL",
+      "doctrinal_area": "Messianic Virgin Birth",
+      "restoration": "LXX chose parthenos for almah — an interpretive translation. Hebrew almah does NOT inherently mean virgin (betulah = virgin). However, the NT (Matt 1:23) cites the LXX version, and the miraculous fulfillment in Yeshua validates the LXX reading as prophetically accurate. Both readings are defensible — the sign is Immanuel, not just the birth method.",
+      "nt_use": "Matthew 1:23 quotes LXX Isaiah 7:14 directly."
+    },
+    {
+      "reference": "Genesis 6:2-4",
+      "mt_text": "The sons of God (bnei ha-Elohim) saw that the daughters of humans were beautiful.",
+      "lxx_text": "The angels of God (hoi angeloi tou theou) saw that the daughters of men were beautiful.",
+      "impact": "CRITICAL",
+      "doctrinal_area": "Watcher/Nephilim Narrative",
+      "restoration": "LXX PRESERVES the original meaning better here. In Job 1:6, 2:1, 38:7, 'sons of God' clearly = heavenly beings/angels. Some later MT-following interpreters tried to make 'sons of God' = righteous men (Seth's line) — a corruption to avoid supernatural interpretation. 1 Enoch, Jubilees, and Jude 1:6 / 2 Peter 2:4 confirm angelic beings. LXX preserves the Watcher narrative accurately.",
+      "nt_use": "Jude 1:6 and 2 Peter 2:4 reference fallen angels — aligning with LXX interpretation."
+    },
+    {
+      "reference": "Deuteronomy 32:8",
+      "mt_text": "When the Most High gave nations their inheritance... he set boundaries according to the number of the sons of Israel.",
+      "lxx_text": "When the Most High divided the nations... he set boundaries according to the number of the angels of God.",
+      "impact": "CRITICAL",
+      "doctrinal_area": "Divine Council / Heavenly Government",
+      "restoration": "DSS 4QDeut(j) reads 'sons of God' (bnei Elohim) — AGREEING with LXX against MT. This is likely the ORIGINAL reading. MT was altered to 'sons of Israel' by later scribes to avoid the divine council concept. RESTORATION: Nations given to angelic 'sons of God' as overseers — Israel reserved directly for YHWH. This aligns with Psalm 82 theology.",
+      "nt_use": "No direct NT quotation, but the divine council concept appears in Ps 82 and Dan 10."
+    },
+    {
+      "reference": "Psalm 22:16",
+      "mt_text": "Like a lion at my hands and feet.",
+      "lxx_text": "They have pierced my hands and feet.",
+      "impact": "CRITICAL",
+      "doctrinal_area": "Messianic Crucifixion Prophecy",
+      "restoration": "TEXTUAL BATTLE: MT reads ka'ari (like a lion). LXX reads 'pierced.' DSS 4QPsa reads כָּארוּ (karu) = 'they dug / pierced' — SUPPORTING LXX. Nahal Hever scroll (5/6HevPs) — also supports 'pierced' reading. The 'like a lion' reading is likely a later scribal change (daleth → resh confusion). RESTORATION: 'They pierced my hands and feet' is the correct reading, confirmed by DSS. Crucifixion described 1000 years before Yeshua.",
+      "nt_use": "Implied in Matthew 27 and John 20:25-27 (Thomas seeing nail marks)."
+    },
+    {
+      "reference": "Jeremiah 1-52 (Book Structure)",
+      "mt_text": "MT Jeremiah is ~15% longer (approx. 2,700 words more) than LXX.",
+      "lxx_text": "LXX Jeremiah is significantly shorter AND has different chapter ordering.",
+      "impact": "SIGNIFICANT",
+      "doctrinal_area": "Prophetic Canonical Formation",
+      "restoration": "4QJer(b,d) from DSS aligns with SHORTER LXX text — suggesting LXX reflects the EARLIER edition of Jeremiah. MT represents a later expanded edition. Both are valid — two 'editions' of Jeremiah existed simultaneously. Core theology is identical in both.",
+      "nt_use": "NT quotes from Jeremiah match MT typically, but the phenomenon shows Scripture had multiple editions before canonization."
+    },
+    {
+      "reference": "Amos 9:11-12",
+      "mt_text": "'That they may possess the remnant of Edom and all the nations that bear my name.'",
+      "lxx_text": "'That the remnant of mankind may seek the Lord, and all the Gentiles who bear my name.'",
+      "impact": "SIGNIFICANT",
+      "doctrinal_area": "Gentile Inclusion / Messianic Kingdom",
+      "restoration": "Acts 15:16-17 quotes LXX version at the Jerusalem Council to justify Gentile inclusion without circumcision. The LXX may have been deliberately interpreted to show universal scope. RESTORATION: Both readings serve God's purpose — MT: Davidic restoration over Edom; LXX: Universal Gentile seeking. The NT argument at Jerusalem Council depended on LXX reading.",
+      "nt_use": "Acts 15:16-17 — James quotes LXX at Jerusalem Council for Gentile inclusion."
+    },
+    {
+      "reference": "Proverbs (Book Order and Additions)",
+      "mt_text": "MT Proverbs follows standard order 1-31.",
+      "lxx_text": "LXX Proverbs has different chapter arrangement AND approximately 130 extra verses not found in MT.",
+      "impact": "MINOR",
+      "doctrinal_area": "Wisdom Literature Transmission",
+      "restoration": "LXX expansions in Proverbs represent Greek wisdom traditions added to the Hebrew core. MT Proverbs is likely more original. The additions are not heretical but are secondary additions.",
+      "nt_use": ""
+    },
+    {
+      "reference": "Daniel (Additions)",
+      "mt_text": "MT Daniel = 12 chapters in Hebrew/Aramaic.",
+      "lxx_text": "LXX Daniel includes 3 additional sections: Prayer of Azariah, Song of the Three Young Men (chapter 3 addition), Susanna (chapter 13), Bel and the Dragon (chapter 14).",
+      "impact": "SIGNIFICANT",
+      "doctrinal_area": "Canonical Boundaries / Deuterocanon",
+      "restoration": "These additions are NOT in MT or DSS Daniel. They were written in Greek and are secondary. Catholic Bible includes them; Protestant Bible does not. RESTORATION: MT/DSS Daniel is the authoritative text. LXX additions are edifying but not original.",
+      "nt_use": ""
+    },
+    {
+      "reference": "Genesis 2:7",
+      "mt_text": "The LORD God formed a man from the dust of the ground and breathed into his nostrils the breath of life, and the man became a living being (nephesh chayah).",
+      "lxx_text": "God formed man from dust and breathed into his face the breath of life, and man became a living soul (psyche zosa).",
+      "impact": "CRITICAL",
+      "doctrinal_area": "Nature of Humanity / Immortal Soul Doctrine",
+      "restoration": "This is WHERE the immortal soul doctrine entered Christianity. Hebrew nephesh = whole animated being (mortal). Greek psyche = soul (which Platonism says is immortal). LXX's use of psyche allowed Greek readers to import Platonic immortal soul concept into Genesis. RESTORATION: Hebrew nephesh is NOT an immortal soul. Man IS a nephesh (living being) — man does not HAVE an immortal soul. Death = cessation of nephesh until resurrection.",
+      "nt_use": "1 Cor 15:45 quotes LXX: 'The first man Adam became a living psyche.'"
+    }
+  ],
+  "theological_terms": {
+    "kyrios": {
+      "greek": "κύριος",
+      "transliteration": "Kyrios",
+      "hebrew": "יְהוָה / אֲדֹנָי",
+      "restored_meaning": "In LXX, Kyrios translates the Divine Name YHWH (~6,800 times). The NT use of Kyrios for Yeshua links him to the Divine Name — a profound Messianic claim, not a separate deity. One LORD (YHWH) = one Kyrios, not three.",
+      "doctrinal_impact": "NT calling Yeshua 'Kyrios' is NOT creating a second God. It attributes YHWH's identity and authority to the Messiah."
+    },
+    "theos": {
+      "greek": "θεός",
+      "transliteration": "Theos",
+      "hebrew": "אֱלֹהִים",
+      "restored_meaning": "LXX translates Elohim as Theos. In Greek philosophy, theos can refer to any divine being. In LXX context, theos = the ONE God of Israel. NT uses theos for the Father primarily.",
+      "doctrinal_impact": "John 1:1 'the Word was theos' — Yeshua shares divine nature/identity, not that there are two gods. Hebrew background: Word (Memra/Logos) is God's self-expression, not a separate person."
+    },
+    "pneuma": {
+      "greek": "πνεῦμα",
+      "transliteration": "Pneuma",
+      "hebrew": "רוּחַ",
+      "restored_meaning": "LXX uses pneuma to translate Hebrew ruach. In Greek philosophy, pneuma is a physical substance (fine matter). In Hebrew, ruach = breath/wind/spirit of God — His active power/presence. Pneuma hagion (Holy Spirit) = ruach ha-qodesh = God's holy breath/power.",
+      "doctrinal_impact": "Trinitarians personify the Holy Spirit as a separate divine person. Hebrew ruach is God's own breath — not separate. Both Greek and Hebrew backgrounds better support 'God's holy power' than 'Third Person of Trinity.'"
+    },
+    "psyche": {
+      "greek": "ψυχή",
+      "transliteration": "Psyche",
+      "hebrew": "נֶפֶשׁ",
+      "restored_meaning": "LXX translates nephesh as psyche. DANGEROUS: in Greek culture, psyche is the immortal, separable soul (Plato). Hebrew nephesh = the whole living being (mortal). This translation OPENED THE DOOR to immortal soul doctrine in Christianity.",
+      "doctrinal_impact": "CRITICAL CORRUPTION: Reading LXX psyche through Platonic lens introduced immortal soul, which leads to hell-torment doctrine. Restoration: Psyche in LXX context = whole person/life, not Platonic immortal soul."
+    },
+    "hades": {
+      "greek": "ᾍδης",
+      "transliteration": "Hades",
+      "hebrew": "שְׁאוֹל",
+      "restored_meaning": "LXX translates Sheol as Hades. DANGEROUS: Greek Hades has regions of torment (Tartarus) in Greek mythology. Hebrew Sheol = the realm of the dead — no conscious torment, all dead go there. Equating Sheol with Greek Hades's torture chamber is a corruption.",
+      "doctrinal_impact": "CRITICAL CORRUPTION: Eternal conscious torment in 'hell' comes from importing Greek Hades mythology into Sheol. Restoration: Sheol/Hades = unconscious waiting for resurrection. Daniel 12:2 — dead 'sleep' until awakened."
+    },
+    "aionios": {
+      "greek": "αἰώνιος",
+      "transliteration": "Aionios",
+      "hebrew": "עוֹלָם",
+      "restored_meaning": "LXX translates olam as aionios. Greek aion = age. Aionios = age-lasting / of the age. NOT necessarily 'eternal' in the sense of endless duration. Context determines meaning. Key: 'aionios punishment' may mean 'punishment of the coming age' not 'endless conscious torment.'",
+      "doctrinal_impact": "Eternal hell doctrine depends heavily on translating aionios as 'eternal' in all contexts. The Greek word's primary meaning is 'pertaining to an age' — duration determined by context."
+    },
+    "logos": {
+      "greek": "λόγος",
+      "transliteration": "Logos",
+      "hebrew": "דָּבָר / מֵמְרָא",
+      "restored_meaning": "In LXX, logos translates Hebrew davar (word, thing, matter). In Aramaic targums, Memra (Word) is used for God's self-expression. John 1:1 uses logos in a Jewish theological sense: God's Word is how He acts and reveals Himself. Logos ≠ separate second person; logos = God's self-expression incarnate in Yeshua.",
+      "doctrinal_impact": "Trinity doctrine uses logos to create 'Second Person.' Hebrew/Aramaic background: logos/Memra = God's own speech/action. Restoration: Yeshua IS God's Word/logos — God's full self-expression — without requiring a separate eternal divine person."
+    },
+    "parthenos": {
+      "greek": "παρθένος",
+      "transliteration": "Parthenos",
+      "hebrew": "עַלְמָה",
+      "restored_meaning": "LXX translates almah as parthenos in Isa 7:14. Hebrew almah = young woman of marriageable age (implied purity). Greek parthenos = specifically a virgin. The LXX interpretive choice shaped Matthew 1:23's fulfillment language.",
+      "doctrinal_impact": "The virgin birth doctrine is supported by LXX translation choice. The MT technical word for virgin is betulah — not used in Isa 7:14. However, the miraculous fulfillment in Yeshua validates the LXX reading."
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "phase": "Phase 2 — Aramaic Targum Integration",
+  "summary": {
+    "total_targum_documents": 5,
+    "total_key_passages": 10,
+    "total_memra_studies": 6,
+    "by_expansion_type": {
+      "Memra (Word) Insertion": 1,
+      "Explanatory Expansion": 4,
+      "Theological Adjustment": 2,
+      "Messianic Interpretation": 3
+    },
+    "messianic_passages": 3
+  },
+  "john_logos_analysis": {
+    "title": "Memra → Logos: Aramaic Roots of John's Gospel",
+    "thesis": "John 1:1 'In the beginning was the Logos (Word)' is rooted in Jewish Aramaic MEMRA theology — NOT Greek Platonic philosophy.",
+    "evidence": [
+      {
+        "point": "Pre-Christian Jewish Theology",
+        "detail": "Targum Onkelos (Torah's official Targum) uses Memra for God's active presence thousands of times. This predates John's Gospel."
+      },
+      {
+        "point": "Creation Connection",
+        "detail": "Targum Neofiti Gen 1:1: 'The spirit of the Memra of YHWH blew over the waters.' John 1:3: 'Through the Logos all things were made.' — IDENTICAL theology."
+      },
+      {
+        "point": "Redemption Function",
+        "detail": "Tg. Jonathan Isa 45:17: Salvation comes through the Memra of YHWH. John 3:16: Salvation through the Logos made flesh."
+      },
+      {
+        "point": "NOT Greek Platonism",
+        "detail": "Greek Logos (Plato, Stoics) is an impersonal cosmic reason. Jewish Memra is YHWH's own personal active Word. John's Logos is closer to Memra than to Greek philosophy."
+      },
+      {
+        "point": "Monotheistic Preservation",
+        "detail": "Memra is always YHWH Himself acting — never a separate divine being. Yeshua AS the Memra = YHWH's full self-expression incarnate in one person. ONE God, not two."
+      }
+    ],
+    "restoration_conclusion": "John 1:1 is a JEWISH statement: 'In the beginning was YHWH's divine Word (Memra), and the Memra was with God (in God's mind/self), and the Memra was God (= God's own expression).' Yeshua is the living Memra — God's complete self-revelation — without requiring a second eternal divine person."
+  },
+  "messianic_summary": {
+    "title": "Pre-Christian Jewish Messianic Interpretation in the Targums",
+    "key_finding": "The official Aramaic Targums of Judaism contain explicit Messianic interpretations of key prophetic passages — BEFORE Christianity existed. This proves that applying these texts to Yeshua is not Christian invention but fulfillment of established Jewish Messianic expectation.",
+    "messianic_passages": [
+      {
+        "reference": "Genesis 3:15",
+        "targum": "Targum Pseudo-Jonathan",
+        "aramaic_messiah_term": "מְשִׁיחָא (Meshicha = Messiah) / שַׁלִּיטָא (Shallita = Ruler)",
+        "significance": "Pseudo-Jonathan expands Gen 3:15 with Messianic overtones. The 'her son' (singular) is given special emphasis — pointing toward a specific individual who will deal the decisive blow."
+      },
+      {
+        "reference": "Isaiah 52:13",
+        "targum": "Targum Jonathan",
+        "aramaic_messiah_term": "מְשִׁיחָא (Meshicha = Messiah) / שַׁלִּיטָא (Shallita = Ruler)",
+        "significance": "EXTRAORDINARY: Targum Jonathan EXPLICITLY introduces the word MESSIAH (Meshicha) into Isaiah 52:13. The Servant IS the Messiah according to the official Babylonian Targum of the Prophets. This was pre"
+      },
+      {
+        "reference": "Micah 5:1 (5:2 MT) — Bethlehem Messiah",
+        "targum": "Targum Jonathan",
+        "aramaic_messiah_term": "מְשִׁיחָא (Meshicha = Messiah) / שַׁלִּיטָא (Shallita = Ruler)",
+        "significance": "Tg. Jonathan inserts 'Messiah' (Meshicha) into Micah 5:2. When the Jerusalem priests answered Herod in Matthew 2:5-6, they were drawing on this established Messianic reading. Bethlehem as Messiah's bi"
+      }
+    ],
+    "implications": [
+      "Isaiah 52:13-53:12 — Tg. Jonathan calls the Servant 'My servant the Messiah'",
+      "Micah 5:2 — Tg. Jonathan: 'from you will go forth the Messiah to rule Israel'",
+      "Gen 3:15 — Tg. Pseudo-Jonathan: Messianic overtones in the woman's seed",
+      "All pre-Christian Jewish tradition — Yeshua's Messianic claims were recognizable"
+    ]
+  },
+  "documents": {
+    "onkelos": {
+      "name": "Targum Onkelos",
+      "covers": "Torah (Genesis, Exodus, Leviticus, Numbers, Deuteronomy)",
+      "date": "2nd century CE (compiled), but traditions much older",
+      "authority": "Official — the authoritative Targum for Torah in Babylonian Jewish tradition",
+      "characteristics": "Conservative literal translation with key theological adjustments. Uses Memra (Word of God) frequently to avoid direct anthropomorphic statements about God. Very precise and controlled paraphrase."
+    },
+    "pseudo_jonathan": {
+      "name": "Targum Pseudo-Jonathan",
+      "covers": "Torah (all five books)",
+      "date": "7th-8th century CE final form (but ancient traditions)",
+      "authority": "Widely used but not 'official' — later and more expansive",
+      "characteristics": "Highly expansive — includes midrashic material, angelology, Messianic interpretations, halakhic discussions. More theologically speculative than Onkelos."
+    },
+    "neofiti": {
+      "name": "Targum Neofiti",
+      "covers": "Torah (all five books)",
+      "date": "1st-3rd century CE (complex composition history)",
+      "authority": "Major discovery — preserves ancient Palestinian Aramaic targum tradition",
+      "characteristics": "Complete Palestinian targum. Contains marginal glosses. Preserves traditions different from Onkelos. Important witness to early synagogue practice."
+    },
+    "jonathan_prophets": {
+      "name": "Targum Jonathan",
+      "covers": "Nevi'im — Former Prophets (Joshua, Judges, Samuel, Kings) and Latter Prophets (Isaiah, Jeremiah, Ezekiel, the Twelve)",
+      "date": "Traditions attributed to Jonathan ben Uzziel (1st c. BCE), finalized 4th-5th century CE",
+      "authority": "Official — the authoritative Targum for Nevi'im in Babylonian tradition",
+      "characteristics": "More interpretive than Onkelos. Makes explicit Messianic interpretations of many prophetic passages. Isaiah 53 is a famous case — Tg. Jonathan APPLIES Isaiah 53 to a Messianic figure but shifts the suffering onto Israel's enemies."
+    },
+    "ketuvim": {
+      "name": "Targum Ketuvim (Writings)",
+      "covers": "Writings — Psalms, Proverbs, Job, Song of Songs, Ruth, Lamentations, Ecclesiastes, Esther, Chronicles",
+      "date": "Variable — different books from different periods (2nd-11th century CE)",
+      "authority": "Non-official — diverse collection, varying authority",
+      "characteristics": "Most expansive and midrashic of all targums. Psalms Targum often expands significantly. Esther Targum (three versions!) is extremely expanded."
+    }
+  },
+  "passages": [
+    {
+      "targum": "Targum Onkelos",
+      "reference": "Genesis 1:27",
+      "english_of_aramaic": "And the LORD created Adam in His image.",
+      "expansion_type": "Theological Adjustment",
+      "significance": "Onkelos keeps 'in His image' but carefully avoids speculating about what that image is — protecting divine transcendence.",
+      "restoration_notes": "The image of God (tzelem Elohim) is preserved in all humans. Restoration implication: all humans bear divine dignity — the basis for justice, mercy, and equal worth."
+    },
+    {
+      "targum": "Targum Onkelos",
+      "reference": "Exodus 3:14",
+      "english_of_aramaic": "I AM WHO I AM — I am He who is.",
+      "expansion_type": "Theological Adjustment",
+      "significance": "Onkelos renders the Divine Name as absolute self-existence. 'I am He who is' — being itself, the ground of all existence. Not a philosophical Trinity, but absolute divine being.",
+      "restoration_notes": "The Divine Name YHWH (Ehyeh = I AM) declares God as the self-existent ONE from whom all being flows. This is the foundation of monotheism — ONE self-existent being."
+    },
+    {
+      "targum": "Targum Onkelos",
+      "reference": "Exodus 20:2-3",
+      "english_of_aramaic": "I am YHWH your God... You shall have no other gods before Me.",
+      "expansion_type": "Explanatory Expansion",
+      "significance": "Pure monotheism — the first commandment. Onkelos translates faithfully. No additions here — the commandment's simplicity is its power.",
+      "restoration_notes": "RESTORATION ANCHOR: This is the absolute foundation. One God, YHWH. No others. Not three persons — ONE."
+    },
+    {
+      "targum": "Targum Onkelos",
+      "reference": "Deuteronomy 6:4",
+      "english_of_aramaic": "Hear, O Israel: YHWH our God, YHWH is one (chad).",
+      "expansion_type": "Explanatory Expansion",
+      "significance": "Onkelos translates echad (one) as chad (one). No expansion, no clarification — the Shema stands in perfect simplicity as the absolute declaration of monotheism.",
+      "restoration_notes": "The Targum has NO Trinity here. chad = ONE. The most important verse in Judaism, preserved perfectly in Aramaic."
+    },
+    {
+      "targum": "Targum Pseudo-Jonathan",
+      "reference": "Genesis 6:1-4 (Watcher Narrative)",
+      "english_of_aramaic": "And the angels of heaven, who are called 'sons of God', saw the daughters of men that they were beautiful.",
+      "expansion_type": "Explanatory Expansion",
+      "significance": "Pseudo-Jonathan EXPLICITLY identifies 'sons of God' as 'angels of heaven' — NO ambiguity about the supernatural nature of the Watcher narrative. This was the standard Jewish interpretation.",
+      "restoration_notes": "CRITICAL VALIDATION: The premier Aramaic targum confirms the supernatural Watcher interpretation. This is not a fringe reading — it was the mainstream Jewish understanding before and during the NT era."
+    },
+    {
+      "targum": "Targum Pseudo-Jonathan",
+      "reference": "Genesis 3:15",
+      "english_of_aramaic": "I will put enmity between you and the woman, and between her son and your offspring — and he will remember against you what you did at the beginning.",
+      "expansion_type": "Messianic Interpretation",
+      "significance": "Pseudo-Jonathan expands Gen 3:15 with Messianic overtones. The 'her son' (singular) is given special emphasis — pointing toward a specific individual who will deal the decisive blow.",
+      "restoration_notes": "The Proto-Evangelion (first gospel): the Seed of the Woman defeats the Serpent. Targum amplifies the Messianic reading. Yeshua as the ultimate fulfillment."
+    },
+    {
+      "targum": "Targum Jonathan",
+      "reference": "Isaiah 52:13",
+      "english_of_aramaic": "Behold, My servant the MESSIAH (Meshicha) will prosper, he will be exalted and great and very strong.",
+      "expansion_type": "Messianic Interpretation",
+      "significance": "EXTRAORDINARY: Targum Jonathan EXPLICITLY introduces the word MESSIAH (Meshicha) into Isaiah 52:13. The Servant IS the Messiah according to the official Babylonian Targum of the Prophets. This was pre-Christian Jewish interpretation — not Christian eisegesis.",
+      "restoration_notes": "This is one of the most important Targumic statements. The same Targum that introduces Messiah into 52:13 then struggles with the suffering in 53 — transferring it to Israel and the nations. But the IDENTIFICATION of the Servant with Messiah is pre-Christian and confirms that Isaiah 53 points to Messiah."
+    },
+    {
+      "targum": "Targum Jonathan",
+      "reference": "Micah 5:1 (5:2 MT) — Bethlehem Messiah",
+      "english_of_aramaic": "And you, Bethlehem Ephrata... from you before Me will go forth the MESSIAH to be ruler over Israel.",
+      "expansion_type": "Messianic Interpretation",
+      "significance": "Tg. Jonathan inserts 'Messiah' (Meshicha) into Micah 5:2. When the Jerusalem priests answered Herod in Matthew 2:5-6, they were drawing on this established Messianic reading. Bethlehem as Messiah's birthplace was non-controversial Jewish belief.",
+      "restoration_notes": "Matthew 2:6 quotes Micah 5:2 — not as Christian invention, but as established pre-Christian Jewish Messianic interpretation confirmed by the official Targum."
+    },
+    {
+      "targum": "Targum Onkelos",
+      "reference": "Leviticus 23:3 (Sabbath)",
+      "english_of_aramaic": "Six days shall work be done, but on the seventh day is a Sabbath of rest.",
+      "expansion_type": "Explanatory Expansion",
+      "significance": "Onkelos faithfully translates the Sabbath command. The seventh day (Saturday) is the Shabbat. No first-day substitution anywhere in Targum tradition.",
+      "restoration_notes": "CONFIRMATION: The entire Aramaic targum tradition consistently preserves the seventh-day Sabbath with no hint of Sunday transfer. Sunday worship is entirely absent from the Targums."
+    },
+    {
+      "targum": "Targum Neofiti",
+      "reference": "Genesis 1:1-3 (Memra at Creation)",
+      "english_of_aramaic": "In the beginning, in wisdom, YHWH created and finished the heavens and earth. And the spirit of the Memra (Word) of YHWH was blowing over the face of the waters.",
+      "expansion_type": "Memra (Word) Insertion",
+      "significance": "Neofiti introduces both wisdom AND Memra at creation. The 'spirit of the Memra of YHWH' hovers over the waters — a profound pre-Christian Jewish theological statement. God creates THROUGH His Word (Memra) and His Spirit.",
+      "restoration_notes": "This is the JEWISH PRECEDENT for John 1:1. John writes: 'In the beginning was the Logos (Word)' drawing on established Aramaic Memra theology — NOT Greek philosophy. Memra = God's own self-expression, not a separate second person."
+    }
+  ],
+  "memra_studies": [
+    {
+      "reference": "Genesis 1:3",
+      "memra_function": "Creative speech — God creates through His Memra (spoken Word).",
+      "john_connection": "John 1:3: 'Through him [the Logos/Word] all things were made.' John's Logos theology is the Aramaic Memra in Greek dress.",
+      "restoration_significance": "God creates through His Word. Memra is God's creative self-expression. This is ONE God acting through His Word — not two beings."
+    },
+    {
+      "reference": "Genesis 28:20-21",
+      "memra_function": "Covenantal relationship — Jacob vows relationship with the Memra of YHWH.",
+      "john_connection": "Demonstrates that Memra = YHWH Himself in covenant relationship — not an intermediary between God and humans.",
+      "restoration_significance": "Memra is how YHWH relates to His people personally. It is God's own personal Presence, not a separate divine being."
+    },
+    {
+      "reference": "Exodus 3:12",
+      "memra_function": "Divine accompaniment — God's Memra as His personal presence with Moses.",
+      "john_connection": "John 14:16-17: The Paraclete (helper/support) as God's abiding presence. Same theological function as the Memra — God's active presence.",
+      "restoration_significance": "God's Memra is God accompanying, not a separate being. This shows ruach/Spirit and Memra/Word are both God Himself present."
+    },
+    {
+      "reference": "Exodus 19:17",
+      "memra_function": "Mediating divine encounter — Israel meets God through His Memra at Sinai.",
+      "john_connection": "John 1:14: 'The Logos became flesh and dwelt among us' — the ultimate Memra manifestation. God meeting humans in person.",
+      "restoration_significance": "God meets His people through His Memra. Yeshua is the ultimate Memra-meeting — God dwelling with humanity."
+    },
+    {
+      "reference": "Deuteronomy 32:1",
+      "memra_function": "Sustaining/nourishing — God's Word sustains life like rain.",
+      "john_connection": "John 6:35: 'I am the bread of life' — Yeshua as the Memra that nourishes. John 7:37-38: 'Rivers of living water' — same life-giving Memra imagery.",
+      "restoration_significance": "The Memra nourishes and sustains — consistent with Yeshua's self-identification as bread/water of life. He IS the living Memra."
+    },
+    {
+      "reference": "Isaiah 45:17",
+      "memra_function": "Redemption — salvation comes through the Memra of YHWH.",
+      "john_connection": "John 4:22: 'Salvation is from the Jews.' Yeshua AS the Memra is the vehicle of YHWH's eternal salvation.",
+      "restoration_significance": "Salvation through YHWH's Memra = salvation through Yeshua the incarnate Memra. ONE God saving through His Word-made-flesh."
+    }
+  ]
+}

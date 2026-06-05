@@ -1,0 +1,297 @@
+{
+  "phase": "Phase 2 — Dead Sea Scrolls Variant Analysis",
+  "summary": {
+    "total_scrolls": 14,
+    "complete_scrolls": 1,
+    "total_variants": 10,
+    "by_significance": {
+      "Confirms Masoretic Text": 3,
+      "Confirms LXX against MT": 1,
+      "Unique DSS Reading": 1,
+      "Pre-Masoretic Evidence": 2,
+      "Supports Restoration Reading": 3
+    },
+    "thematic_findings": 7
+  },
+  "restoration_report": {
+    "title": "DSS Restoration Validation Report",
+    "total_scrolls_analyzed": 14,
+    "total_variants_cataloged": 10,
+    "total_thematic_findings": 7,
+    "restoration_supporting_variants": 5,
+    "confirmed_restoration_doctrines": [
+      {
+        "doctrine": "Seventh-day Sabbath (Saturday)",
+        "dss_support": "CD Damascus Document — universal Sabbath observance documented. No Sunday practice anywhere in DSS.",
+        "confidence": "CONFIRMED beyond doubt"
+      },
+      {
+        "doctrine": "Torah as Foundation",
+        "dss_support": "Entire DSS corpus — community rule, halakhic letters, all organized around Torah obedience",
+        "confidence": "CONFIRMED beyond doubt"
+      },
+      {
+        "doctrine": "Bodily Resurrection (not immortal soul)",
+        "dss_support": "4QPsEzekiel, 4QInstruction, Daniel 12:2 in 4QDan — all confirm resurrection hope, not soul ascent",
+        "confidence": "CONFIRMED"
+      },
+      {
+        "doctrine": "God's Appointed Times (Lev 23 festivals)",
+        "dss_support": "4QCalendrical Documents — both solar and lunar communities observed biblical festivals; no Christmas/Easter",
+        "confidence": "CONFIRMED beyond doubt"
+      },
+      {
+        "doctrine": "Watcher/Fallen Angel Narrative",
+        "dss_support": "4QEnoch, 1QM, 4QGiants — extensive Watcher theology as mainstream Second Temple belief",
+        "confidence": "CONFIRMED as ancient mainstream belief"
+      },
+      {
+        "doctrine": "Isaiah 53 as pre-Christian Messianic text",
+        "dss_support": "1QIsa(a) — complete Isaiah 125 BCE — Isaiah 53 confirmed written centuries before Yeshua",
+        "confidence": "CONFIRMED with absolute certainty"
+      },
+      {
+        "doctrine": "God is ONE (Monotheism)",
+        "dss_support": "Nash Papyrus + DSS Deuteronomy — Shema identical in all witnesses",
+        "confidence": "CONFIRMED — no manuscript anywhere supports Trinity"
+      }
+    ],
+    "key_insight": "The Dead Sea Scrolls, discovered 1947-1956, provide overwhelming confirmation for the IAM restoration framework. The Hebrew/Jewish theology of the Second Temple period — Torah observance, seventh-day Sabbath, biblical festivals, bodily resurrection, monotheism, and Watcher theology — was systematically corrupted by later Gentile Christianity through Greek philosophy and Roman imperial influence."
+  },
+  "scrolls": {
+    "1QIsa-a": {
+      "scroll_id": "1QIsa(a)",
+      "date": "125-100 BCE",
+      "content": "Complete Book of Isaiah (all 66 chapters)",
+      "condition": "Complete",
+      "significance": "THE GREAT ISAIAH SCROLL — the oldest complete biblical manuscript ever found. Confirms the entire text of Isaiah was written as a single document before the Common Era. Predates Yeshua by 125+ years — devastating to any theory that Isaiah 53 was written after the fact."
+    },
+    "1QIsa-b": {
+      "scroll_id": "1QIsa(b)",
+      "date": "50-25 BCE",
+      "content": "Partial Isaiah — chapters 10-66 with gaps",
+      "condition": "Substantial Fragments",
+      "significance": "Second Isaiah scroll — closer to MT text. Comparison with 1QIsa(a) reveals orthographic evolution over time."
+    },
+    "4QSam-a": {
+      "scroll_id": "4QSam(a)",
+      "date": "50-25 BCE",
+      "content": "Substantial portions of 1 & 2 Samuel",
+      "condition": "Substantial Fragments",
+      "significance": "Often agrees with LXX Samuel against MT — demonstrates that LXX Samuel preserved an ancient Hebrew text tradition that the MT later revised. Critical for 1-2 Samuel textual restoration."
+    },
+    "4QJer-b": {
+      "scroll_id": "4QJer(b)",
+      "date": "200-150 BCE",
+      "content": "Fragments of Jeremiah 9-10, 43-44",
+      "condition": "Fragmentary",
+      "significance": "CRITICAL: Aligns with SHORTER LXX Jeremiah. Confirms that the LXX's shorter Jeremiah reflects an EARLIER Hebrew text. MT's longer Jeremiah is a LATER expanded edition."
+    },
+    "4QGen-a": {
+      "scroll_id": "4QGen(a)",
+      "date": "30 BCE - 68 CE",
+      "content": "Substantial portions of Genesis",
+      "condition": "Substantial Fragments",
+      "significance": "Near-complete Genesis confirms MT with only minor orthographic differences. Genesis text was highly stable in transmission."
+    },
+    "4QDeut-j": {
+      "scroll_id": "4QDeut(j)",
+      "date": "100-75 BCE",
+      "content": "Deuteronomy 32 (Song of Moses) and other sections",
+      "condition": "Partial Fragments",
+      "significance": "CRITICAL: Reads 'sons of God' (bnei Elohim) in Deut 32:8 — agreeing with LXX against MT's 'sons of Israel.' Confirms the divine council text is original."
+    },
+    "4QPsa": {
+      "scroll_id": "4QPsa",
+      "date": "50 BCE - 50 CE",
+      "content": "Psalms 5-6, 25, 31, 33, 36, 38, 71, 22, 107, 109, and others",
+      "condition": "Substantial Fragments",
+      "significance": "CRITICAL for Psalm 22:16: reads כָּארוּ (karu = they pierced) supporting LXX 'pierced my hands and feet' against MT 'like a lion.' Confirms the Messianic crucifixion reading."
+    },
+    "11QPsa": {
+      "scroll_id": "11QPsa",
+      "date": "30-50 CE",
+      "content": "49 canonical psalms + 7 non-canonical compositions",
+      "condition": "Nearly Complete",
+      "significance": "The Great Psalms Scroll — shows psalms in different order than MT. Includes Psalm 151 (canonical in LXX, not MT). Shows fluid psalter organization in Second Temple period."
+    },
+    "11QTemple": {
+      "scroll_id": "11QTemple",
+      "date": "50-70 CE (copy of older text)",
+      "content": "The Temple Scroll — detailed Torah-like instructions for the temple",
+      "condition": "Nearly Complete",
+      "significance": "Longest DSS scroll (8.15 m). Not a biblical book — sectarian composition. Rewrites Torah in first-person divine speech. Shows how Second Temple Jews interpreted and expanded Torah law."
+    },
+    "1QS": {
+      "scroll_id": "1QS",
+      "date": "100-75 BCE",
+      "content": "Community Rule (Serekh ha-Yahad) — Essene community regulations",
+      "condition": "Nearly Complete",
+      "significance": "The constitution of the Qumran community. Shows Torah-based communal life: shared property, ritual purity, two messiahs (priestly + Davidic), dualistic light vs. darkness theology."
+    },
+    "1QM": {
+      "scroll_id": "1QM",
+      "date": "75-50 BCE",
+      "content": "War Scroll (Milkhamah) — eschatological battle between Sons of Light and Darkness",
+      "condition": "Substantial Fragments",
+      "significance": "Reveals Qumran's cosmic dualism — Sons of Light vs. Sons of Darkness. Shows Second Temple apocalyptic theology. Watcher/angel warfare theme important for understanding the cosmic conflict."
+    },
+    "4QEnoch": {
+      "scroll_id": "4QEn(a-g)",
+      "date": "200-150 BCE",
+      "content": "Aramaic fragments of 1 Enoch (Book of Watchers, Similitudes fragments, etc.)",
+      "condition": "Fragmentary",
+      "significance": "CRITICAL for Watcher narrative: Confirms 1 Enoch was circulating in pre-Christian Judaism. Shows the supernatural interpretation of Gen 6 (Watchers = fallen angels) was established Jewish belief, not later invention. Jude 1:14-15 quotes 1 Enoch 1:9."
+    },
+    "4QDan-a": {
+      "scroll_id": "4QDan(a)",
+      "date": "120-100 BCE",
+      "content": "Substantial Daniel fragments including Daniel 1-3, 8, 10-12",
+      "condition": "Substantial Fragments",
+      "significance": "Near-contemporary to Daniel's supposed date by critics (165 BCE). If Daniel was WRITTEN 165 BCE, this scroll was copied almost immediately. Confirms Daniel 12:2 (resurrection) as pre-Christian."
+    },
+    "Nash_Papyrus": {
+      "scroll_id": "Nash Papyrus",
+      "date": "150-100 BCE",
+      "content": "Ten Commandments (Exod 20) + Shema (Deut 6:4-5)",
+      "condition": "Partial Fragments",
+      "significance": "Pre-DSS discovery (1902). Confirms the Shema text identity. Shows Exodus 20 and Deuteronomy 6 were paired liturgically before DSS era."
+    }
+  },
+  "variants": [
+    {
+      "scroll": "4QDeut(j)",
+      "reference": "Deuteronomy 32:8",
+      "dss_text": "בְּנֵי אֱלֹהִים (sons of God/Elohim)",
+      "mt_text": "בְּנֵי יִשְׂרָאֵל (sons of Israel)",
+      "lxx_alignment": "agrees — LXX also reads 'angels of God'",
+      "significance": "Supports Restoration Reading",
+      "restoration_impact": "CONFIRMS the divine council reading. Nations given to angelic 'sons of God.' MT was altered to 'sons of Israel' — probably by scribes uncomfortable with the divine council theology."
+    },
+    {
+      "scroll": "4QPsa",
+      "reference": "Psalm 22:16",
+      "dss_text": "כָּארוּ (karu = they dug / pierced)",
+      "mt_text": "כָּאֲרִי (ka'ari = like a lion)",
+      "lxx_alignment": "agrees — LXX reads 'they pierced my hands and feet'",
+      "significance": "Supports Restoration Reading",
+      "restoration_impact": "CRITICAL: The 'pierced' reading in DSS confirms LXX. Daleth (ד) vs. Resh (ר) — a common scribal confusion. DSS reads 'pierced' — direct Messianic fulfillment reading confirmed as pre-Christian text."
+    },
+    {
+      "scroll": "4QJer(b)",
+      "reference": "Jeremiah (overall structure)",
+      "dss_text": "Shorter text matching LXX Jeremiah",
+      "mt_text": "Longer MT Jeremiah (~15% more content)",
+      "lxx_alignment": "agrees — this is the LXX-length Jeremiah",
+      "significance": "Pre-Masoretic Evidence",
+      "restoration_impact": "CONFIRMS two editions of Jeremiah existed. DSS 4QJer(b) and 4QJer(d) preserve the SHORT edition (like LXX). MT represents a LATER expanded edition. Both are legitimate — but LXX/DSS Jeremiah is the EARLIER text."
+    },
+    {
+      "scroll": "4QSam(a)",
+      "reference": "1 Samuel 10:27 - 11:1",
+      "dss_text": "Includes a paragraph about Nahash the Ammonite blinding Israelites — not in MT. LXX includes it.",
+      "mt_text": "MT lacks this paragraph entirely",
+      "lxx_alignment": "agrees with LXX — both have the extra paragraph",
+      "significance": "Pre-Masoretic Evidence",
+      "restoration_impact": "Shows MT occasionally omitted material present in earlier texts. The Nahash paragraph is now included in some critical editions as authentic. MT is not always the most 'original' text."
+    },
+    {
+      "scroll": "1QIsa-a",
+      "reference": "Isaiah 53:11",
+      "dss_text": "יִרְאֶה אוֹר (he shall see light) — adds the word 'light' (or)",
+      "mt_text": "יִרְאֶה — 'he shall see' (no 'light' in MT)",
+      "lxx_alignment": "agrees — LXX includes 'light'",
+      "significance": "Confirms LXX against MT",
+      "restoration_impact": "The Great Isaiah Scroll and LXX both add 'light' in Isa 53:11: 'After his suffering he shall see light and be satisfied.' Most modern translations now include 'light' based on DSS/LXX. Confirms Servant's resurrection/vindication — seeing light after death."
+    },
+    {
+      "scroll": "1QIsa-a",
+      "reference": "Isaiah 7:14",
+      "dss_text": "הָעַלְמָה (ha-almah = the young woman) — identical to MT",
+      "mt_text": "הָעַלְמָה (ha-almah = the young woman)",
+      "lxx_alignment": "disagrees — LXX chose parthenos (virgin)",
+      "significance": "Confirms Masoretic Text",
+      "restoration_impact": "DSS confirms MT: 'almah' is the ORIGINAL word. The Greek 'parthenos' is LXX's interpretive translation. Hebrew base is almah (young woman) — LXX interpretation amplified the Messianic reading but changed the word."
+    },
+    {
+      "scroll": "4QEn-a",
+      "reference": "1 Enoch 6-11 (Book of Watchers)",
+      "dss_text": "The Watchers (Irin) — angels who descended and took human wives, corrupting humanity and teaching forbidden knowledge.",
+      "mt_text": "Genesis 6:1-4 (terse account in MT)",
+      "lxx_alignment": "LXX Gen 6 calls them 'angels of God' — supporting Enoch narrative",
+      "significance": "Supports Restoration Reading",
+      "restoration_impact": "CRITICAL for Watcher framework: 1 Enoch (pre-Christian, found at Qumran) provides the FULL narrative of the Watcher rebellion that Genesis 6 merely alludes to. This was established Second Temple Jewish belief. Jude 1:6, 2 Peter 2:4, and Revelation draw on this tradition. The IAM corruption framework is VALIDATED by this ancient source."
+    },
+    {
+      "scroll": "11QPsa",
+      "reference": "Psalm 151 (non-canonical in MT)",
+      "dss_text": "Psalm 151: David's autobiography — shepherd, anointing, battle with Goliath",
+      "mt_text": "Not present in MT Psalter",
+      "lxx_alignment": "agrees — LXX Psalms includes Psalm 151",
+      "significance": "Unique DSS Reading",
+      "restoration_impact": "Shows that the Psalter was not rigidly fixed before Qumran era. Different communities had slightly different psalm collections. The 150-psalm MT canon is a later standardization."
+    },
+    {
+      "scroll": "4QDan-a",
+      "reference": "Daniel 12:2",
+      "dss_text": "לְחַיֵּי עוֹלָם (everlasting life) — identical to MT",
+      "mt_text": "וְרַבִּים מִיְּשֵׁנֵי אַדְמַת-עָפָר יָקִיצוּ",
+      "lxx_alignment": "Theodotion LXX closely follows MT/DSS",
+      "significance": "Confirms Masoretic Text",
+      "restoration_impact": "ALL witnesses agree on Daniel 12:2 bodily resurrection text. DSS, MT, LXX — unanimous. The resurrection doctrine is BEYOND textual dispute."
+    },
+    {
+      "scroll": "Nash_Papyrus",
+      "reference": "Deuteronomy 6:4 (Shema)",
+      "dss_text": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+      "mt_text": "Identical",
+      "lxx_alignment": "Identical (LXX: Ἄκουε Ισραηλ Κύριος ὁ θεὸς ἡμῶν Κύριος εἷς ἐστίν)",
+      "significance": "Confirms Masoretic Text",
+      "restoration_impact": "THE most confirmed text in all of ancient Judaism. Nash Papyrus, DSS, MT, LXX — UNANIMOUS. God is ONE. No manuscript tradition in any language supports Trinity."
+    }
+  ],
+  "thematic_findings": [
+    {
+      "topic": "Two Messiahs Concept",
+      "source": "1QS, 1QSa, CD (Damascus Document)",
+      "finding": "Qumran community expected TWO messiahs: a priestly Messiah of Aaron and a royal Messiah of Israel/David. The priestly messiah ranked first.",
+      "significance": "Shows pre-Christian Jewish messianism was diverse. Yeshua fulfills BOTH — royal (Davidic) AND priestly (Melchizedek, Heb 7). The two-messiah expectation is resolved in one person."
+    },
+    {
+      "topic": "Watcher/Angel Theology",
+      "source": "4QEn(a-g), 4QEnGiants, 1QM, 4QAmram",
+      "finding": "Extensive Second Temple Jewish theology about fallen Watchers, their offspring the Nephilim, cosmic warfare, and demonic beings. This was mainstream Jewish belief before and during NT era.",
+      "significance": "VALIDATES the IAM corruption framework. Watcher interference in human history is not a modern invention — it was core Second Temple Jewish theology known to the NT authors. Jude, Peter, Paul, and Revelation all draw on this framework."
+    },
+    {
+      "topic": "Torah Observance as Core Identity",
+      "source": "CD, 1QS, 4QMMT",
+      "finding": "The Qumran community was rigorously Torah-observant. 4QMMT (Miqtzat Ma'asei haTorah = Some Torah Rulings) shows precise halakhic debates about clean/unclean, Sabbath, festivals.",
+      "significance": "CONFIRMS Torah observance was central to authentic Second Temple Judaism. Paul's 'works of the law' in Galatians refers to specific boundary-marker Torah rulings (like circumcision/clean food) — NOT all Torah observance. Torah foundation is essential."
+    },
+    {
+      "topic": "Sabbath Observance",
+      "source": "CD (Damascus Document), 1QS",
+      "finding": "Qumran community observed the seventh-day Sabbath with extreme strictness. CD lists 39 prohibited Sabbath activities. Solar calendar used for festival timing.",
+      "significance": "CONFIRMS the seventh-day Sabbath was universally observed in Second Temple Judaism. No community used Sunday. Sunday worship entered Christianity through Roman/Gentile influence, not from Torah or Yeshua."
+    },
+    {
+      "topic": "Festival Calendar",
+      "source": "1QS, 4QCalendrical Documents",
+      "finding": "The Qumran community used a solar calendar (364 days) for determining the biblical festivals. Disagreed with the lunar calendar of Jerusalem temple. But BOTH observed the Leviticus 23 festivals — not pagan celebrations.",
+      "significance": "CONFIRMS God's seven appointed times (Lev 23) were the authentic festival calendar. The debate was about TIMING (solar vs lunar), not WHAT to celebrate. Christmas/Easter/Halloween have ZERO basis in any Jewish tradition."
+    },
+    {
+      "topic": "Community of the New Covenant",
+      "source": "CD (Damascus Document), 1QS",
+      "finding": "Qumran community called themselves 'the New Covenant in the land of Damascus.' They saw themselves as the remnant who had re-entered Jeremiah's New Covenant.",
+      "significance": "Shows Jeremiah 31 New Covenant expectation was central to Second Temple Judaism. Yeshua's 'new covenant' language at the Last Supper (Luke 22:20) directly invokes this tradition. The New Covenant is Torah written on the heart — not Torah abolished."
+    },
+    {
+      "topic": "Dead (Sleep) Resurrection Hope",
+      "source": "4QPseudo-Ezekiel, 4QInstruction, Thanksgiving Hymns",
+      "finding": "Multiple DSS texts reflect resurrection hope consistent with Daniel 12. The dead are described as sleeping until divine awakening. No DSS text promotes the Platonic immortal soul ascending to heaven at death.",
+      "significance": "CONFIRMS: Hebrew resurrection theology (sleep → awaken) is the authentic tradition. The immortal soul ascending to heaven at death is Greek/Platonic, not Jewish/biblical. Bodily resurrection at the end of the age is the consistent Hebrew hope."
+    }
+  ]
+}

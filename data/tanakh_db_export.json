@@ -1,0 +1,465 @@
+{
+  "phase": "Phase 2 — Hebrew Tanakh Source Text Database",
+  "summary": {
+    "total_books": 19,
+    "by_section": {
+      "Torah": 5,
+      "Nevi'im": 10,
+      "Ketuvim": 4
+    },
+    "total_key_passages": 11,
+    "total_word_studies": 8,
+    "manuscript_traditions_covered": [
+      "MT (Masoretic Text)",
+      "LXX (Septuagint)",
+      "SP (Samaritan Pentateuch)",
+      "DSS (Dead Sea Scrolls)",
+      "Targum (Aramaic)"
+    ]
+  },
+  "books": {
+    "genesis": {
+      "english_name": "Genesis",
+      "hebrew_name": "בְּרֵאשִׁית",
+      "transliteration": "Bereshit",
+      "section": "Torah",
+      "chapter_count": 50,
+      "verse_count": 1533,
+      "key_themes": [
+        "Creation",
+        "Covenant",
+        "Patriarchs",
+        "Divine Election",
+        "Sin & Redemption"
+      ],
+      "manuscript_notes": "Near-complete preservation in Dead Sea Scrolls (4QGen). Samaritan Pentateuch diverges at ~6,000 points but preserves ancient readings."
+    },
+    "exodus": {
+      "english_name": "Exodus",
+      "hebrew_name": "שְׁמוֹת",
+      "transliteration": "Shemot",
+      "section": "Torah",
+      "chapter_count": 40,
+      "verse_count": 1213,
+      "key_themes": [
+        "Redemption",
+        "Covenant at Sinai",
+        "Torah Law",
+        "Tabernacle",
+        "Divine Name YHWH"
+      ],
+      "manuscript_notes": "Exodus 20 (Ten Commandments) preserved in multiple DSS scrolls. SP expands to include Gerizim worship commands — later addition."
+    },
+    "leviticus": {
+      "english_name": "Leviticus",
+      "hebrew_name": "וַיִּקְרָא",
+      "transliteration": "Vayikra",
+      "section": "Torah",
+      "chapter_count": 27,
+      "verse_count": 859,
+      "key_themes": [
+        "Holiness Code",
+        "Sacrificial System",
+        "Clean/Unclean",
+        "Appointed Times",
+        "Jubilee"
+      ],
+      "manuscript_notes": "Leviticus 23 (Appointed Times) is among the most stable texts in DSS comparisons."
+    },
+    "numbers": {
+      "english_name": "Numbers",
+      "hebrew_name": "בְּמִדְבַּר",
+      "transliteration": "Bamidbar",
+      "section": "Torah",
+      "chapter_count": 36,
+      "verse_count": 1288,
+      "key_themes": [
+        "Wilderness Wandering",
+        "Covenant Faithfulness",
+        "Priestly Service",
+        "Land Promises"
+      ],
+      "manuscript_notes": "Numbers 24 (Balaam oracles) shows remarkable stability across MT, SP, and DSS."
+    },
+    "deuteronomy": {
+      "english_name": "Deuteronomy",
+      "hebrew_name": "דְּבָרִים",
+      "transliteration": "Devarim",
+      "section": "Torah",
+      "chapter_count": 34,
+      "verse_count": 959,
+      "key_themes": [
+        "Shema",
+        "Covenant Renewal",
+        "Moses' Farewell",
+        "Land Inheritance",
+        "Prophetic Succession"
+      ],
+      "manuscript_notes": "The Shema (Deut 6:4) is preserved identically in all manuscript traditions — its monotheistic declaration is beyond dispute."
+    },
+    "joshua": {
+      "english_name": "Joshua",
+      "hebrew_name": "יְהוֹשֻׁעַ",
+      "transliteration": "Yehoshua",
+      "section": "Nevi'im",
+      "chapter_count": 24,
+      "verse_count": 658,
+      "key_themes": [
+        "Conquest",
+        "Covenant Faithfulness",
+        "Land Allocation",
+        "Covenant Renewal at Shechem"
+      ],
+      "manuscript_notes": "4QJosh (DSS) contains a notable variant in chapter 8 — altar location differs from MT."
+    },
+    "judges": {
+      "english_name": "Judges",
+      "hebrew_name": "שׁוֹפְטִים",
+      "transliteration": "Shoftim",
+      "section": "Nevi'im",
+      "chapter_count": 21,
+      "verse_count": 618,
+      "key_themes": [
+        "Cyclical Sin",
+        "Divine Deliverance",
+        "Spirit Empowerment",
+        "Covenant Consequences"
+      ],
+      "manuscript_notes": "MT and LXX show different organizational structures — LXX may reflect an earlier edition."
+    },
+    "samuel": {
+      "english_name": "Samuel (1 & 2)",
+      "hebrew_name": "שְׁמוּאֵל",
+      "transliteration": "Shemuel",
+      "section": "Nevi'im",
+      "chapter_count": 55,
+      "verse_count": 1506,
+      "key_themes": [
+        "Davidic Covenant",
+        "Monarchy Establishment",
+        "Prophetic Ministry",
+        "Divine Kingship"
+      ],
+      "manuscript_notes": "4QSam(a) from DSS is often closer to LXX than MT — critical for textual reconstruction."
+    },
+    "kings": {
+      "english_name": "Kings (1 & 2)",
+      "hebrew_name": "מְלָכִים",
+      "transliteration": "Melakhim",
+      "section": "Nevi'im",
+      "chapter_count": 47,
+      "verse_count": 1535,
+      "key_themes": [
+        "Temple Construction",
+        "Prophetic Confrontation",
+        "Covenant Consequences",
+        "Exile"
+      ],
+      "manuscript_notes": "LXX Kings shows significant rearrangement — reflects possible different source compilation."
+    },
+    "isaiah": {
+      "english_name": "Isaiah",
+      "hebrew_name": "יְשַׁעְיָהוּ",
+      "transliteration": "Yeshayahu",
+      "section": "Nevi'im",
+      "chapter_count": 66,
+      "verse_count": 1292,
+      "key_themes": [
+        "Servant of YHWH",
+        "New Exodus",
+        "Messianic Hope",
+        "Monotheism",
+        "Universal Salvation"
+      ],
+      "manuscript_notes": "1QIsa(a) from DSS is COMPLETE — the oldest complete biblical scroll (125 BCE). Highly stable text confirms Isaiah 53 as pre-Christian."
+    },
+    "jeremiah": {
+      "english_name": "Jeremiah",
+      "hebrew_name": "יִרְמְיָהוּ",
+      "transliteration": "Yirmeyahu",
+      "section": "Nevi'im",
+      "chapter_count": 52,
+      "verse_count": 1364,
+      "key_themes": [
+        "New Covenant",
+        "Suffering Prophet",
+        "Judgment & Hope",
+        "Torah Written on Heart"
+      ],
+      "manuscript_notes": "MAJOR textual variation: LXX Jeremiah is ~15% shorter than MT. 4QJer(b,d) from DSS align with shorter LXX text — MT may reflect later expansion."
+    },
+    "ezekiel": {
+      "english_name": "Ezekiel",
+      "hebrew_name": "יְחֶזְקֵאל",
+      "transliteration": "Yehezkel",
+      "section": "Nevi'im",
+      "chapter_count": 48,
+      "verse_count": 1273,
+      "key_themes": [
+        "Divine Throne-Chariot",
+        "Prophecy to Dry Bones",
+        "New Temple Vision",
+        "New Covenant"
+      ],
+      "manuscript_notes": "11QEzek (DSS) shows Ezekiel was generally stable in transmission."
+    },
+    "hosea": {
+      "english_name": "Hosea",
+      "hebrew_name": "הוֹשֵׁעַ",
+      "transliteration": "Hoshea",
+      "section": "Nevi'im",
+      "chapter_count": 14,
+      "verse_count": 197,
+      "key_themes": [
+        "Covenant Love",
+        "Spiritual Adultery",
+        "Divine Compassion",
+        "Return to YHWH"
+      ],
+      "manuscript_notes": "The Twelve (minor prophets) were preserved as a single scroll — 4QXII(g) at Qumran."
+    },
+    "amos": {
+      "english_name": "Amos",
+      "hebrew_name": "עָמוֹס",
+      "transliteration": "Amos",
+      "section": "Nevi'im",
+      "chapter_count": 9,
+      "verse_count": 146,
+      "key_themes": [
+        "Social Justice",
+        "Judgment on Nations",
+        "Day of YHWH",
+        "True Worship"
+      ],
+      "manuscript_notes": "Preserved in the Twelve scroll. Amos 9:11-12 variant in LXX impacts NT Acts 15 quotation."
+    },
+    "micah": {
+      "english_name": "Micah",
+      "hebrew_name": "מִיכָה",
+      "transliteration": "Mikhah",
+      "section": "Nevi'im",
+      "chapter_count": 7,
+      "verse_count": 105,
+      "key_themes": [
+        "Justice, Mercy, Humility",
+        "Bethlehem Messiah",
+        "Divine Lawsuit",
+        "Future Hope"
+      ],
+      "manuscript_notes": "Micah 5:2 (Bethlehem prophecy) is identical in MT and DSS fragments."
+    },
+    "psalms": {
+      "english_name": "Psalms",
+      "hebrew_name": "תְּהִלִּים",
+      "transliteration": "Tehillim",
+      "section": "Ketuvim",
+      "chapter_count": 150,
+      "verse_count": 2527,
+      "key_themes": [
+        "Worship",
+        "Lament",
+        "Wisdom",
+        "Messianic Hope",
+        "Creation",
+        "Torah Meditation"
+      ],
+      "manuscript_notes": "11QPsa (DSS) contains 49 canonical psalms plus non-canonical compositions. Psalm ordering differs from MT — reflects liturgical use variation."
+    },
+    "proverbs": {
+      "english_name": "Proverbs",
+      "hebrew_name": "מִשְׁלֵי",
+      "transliteration": "Mishlei",
+      "section": "Ketuvim",
+      "chapter_count": 31,
+      "verse_count": 915,
+      "key_themes": [
+        "Wisdom",
+        "Fear of YHWH",
+        "Practical Ethics",
+        "Woman of Valor",
+        "Lady Wisdom"
+      ],
+      "manuscript_notes": "LXX Proverbs contains significant additions and reordering — Greek expansion of wisdom."
+    },
+    "job": {
+      "english_name": "Job",
+      "hebrew_name": "אִיּוֹב",
+      "transliteration": "Iyov",
+      "section": "Ketuvim",
+      "chapter_count": 42,
+      "verse_count": 1070,
+      "key_themes": [
+        "Suffering",
+        "Divine Justice",
+        "Cosmic Drama",
+        "Whirlwind Theophany",
+        "Restoration"
+      ],
+      "manuscript_notes": "LXX Job is ~1/6 shorter than MT — Greek version may reflect earlier, shorter edition."
+    },
+    "daniel": {
+      "english_name": "Daniel",
+      "hebrew_name": "דָּנִיֵּאל",
+      "transliteration": "Daniel",
+      "section": "Ketuvim",
+      "chapter_count": 12,
+      "verse_count": 357,
+      "key_themes": [
+        "Son of Man",
+        "Resurrection (12:2)",
+        "Kingdoms of World",
+        "Divine Sovereignty",
+        "Messianic Timeline"
+      ],
+      "manuscript_notes": "Daniel written in both Hebrew AND Aramaic (2:4b–7:28). 4QDan(a) confirms MT text. LXX Theodotion version closer to MT than Old Greek."
+    }
+  },
+  "key_passages": [
+    {
+      "reference": "Genesis 1:1",
+      "hebrew": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
+      "english": "In the beginning God created the heavens and the earth.",
+      "tradition": "MT (identical in DSS 4QGen, SP)",
+      "significance": "The foundational declaration of monotheistic creation. Elohim is a plural of majesty — the ONE Creator.",
+      "restoration_notes": "No restoration needed. This verse is stable across all manuscript traditions."
+    },
+    {
+      "reference": "Deuteronomy 6:4",
+      "hebrew": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+      "english": "Hear, O Israel: YHWH our God, YHWH is one.",
+      "tradition": "MT (confirmed DSS, SP, LXX — most stable verse in entire Tanakh)",
+      "significance": "The Shema — Israel's core monotheistic confession. אֶחָד (echad) means absolute unity. No textual tradition supports a Trinity reading.",
+      "restoration_notes": "This verse DESTROYS the Trinity doctrine with mathematical certainty. All manuscript witnesses agree: God is ONE."
+    },
+    {
+      "reference": "Deuteronomy 18:15",
+      "hebrew": "נָבִיא מִקִּרְבְּךָ מֵאַחֶיךָ כָּמֹנִי יָקִים לְךָ יְהוָה אֱלֹהֶיךָ אֵלָיו תִּשְׁמָעוּן",
+      "english": "YHWH your God will raise up for you a prophet like me from among your brothers. You must listen to him.",
+      "tradition": "MT, SP (SP emphasizes this as foundational — Gerizim-Shechem context), DSS",
+      "significance": "The prophetic-Messianic promise fulfilled in Yeshua (Jesus). Acts 3:22 and 7:37 explicitly apply this to Yeshua.",
+      "restoration_notes": "Key Messianic passage. SP expansion adds 'in the place I choose' but does not affect the core prophecy."
+    },
+    {
+      "reference": "Isaiah 7:14",
+      "hebrew": "לָכֵן יִתֵּן אֲדֹנָי הוּא לָכֶם אוֹת הִנֵּה הָעַלְמָה הָרָה וְיֹלֶדֶת בֵּן וְקָרָאת שְׁמוֹ עִמָּנוּ אֵל",
+      "english": "Therefore the Lord himself will give you a sign: The young woman will conceive and give birth to a son, and will call him Immanuel.",
+      "tradition": "MT: עַלְמָה (almah = young woman of marriageable age). LXX: παρθένος (parthenos = virgin) — interpretive translation.",
+      "significance": "Critical Messianic prophecy. Hebrew 'almah' = young woman (not necessarily virgin). LXX chose 'parthenos' which NT Matthew 1:23 quotes. The fulfillment in Yeshua makes the LXX rendering theologically valid.",
+      "restoration_notes": "TEXTUAL NOTE: MT uses almah (young woman), not betulah (virgin). Both readings can apply to Yeshua. The sign is Immanuel — God with us."
+    },
+    {
+      "reference": "Isaiah 52:13-53:12",
+      "hebrew": "הִנֵּה יַשְׂכִּיל עַבְדִּי יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד",
+      "english": "See, my servant will act wisely; he will be raised and lifted up and highly exalted.",
+      "tradition": "1QIsa(a) — COMPLETE Isaiah scroll from DSS (125 BCE) confirms every word. No textual ambiguity.",
+      "significance": "The Suffering Servant passage — most detailed Messianic prophecy in Tanakh. Written 700+ years before Yeshua, confirmed pre-Christian by DSS.",
+      "restoration_notes": "This passage is devastatingly clear. Restoration: Apply it to Yeshua (Jesus) as the fulfillment. Jewish tradition sometimes applied this to Israel collectively — but the individual, innocent sufferer who bears others' sin points to Messiah."
+    },
+    {
+      "reference": "Psalm 22:1",
+      "hebrew": "אֵלִי אֵלִי לָמָה עֲזַבְתָּנִי",
+      "english": "My God, my God, why have you forsaken me?",
+      "tradition": "MT, LXX (ὁ θεός μου ὁ θεός μου πρόσχες μοι), confirmed DSS 11QPsa",
+      "significance": "Quoted by Yeshua on the cross (Matthew 27:46, Mark 15:34). The entire Psalm 22 describes crucifixion-like suffering 1000 years before crucifixion was invented.",
+      "restoration_notes": "Psalm 22:16 — Hebrew MT: כָּאֲרִי (ka'ari = like a lion). Many DSS, LXX: כָּארוּ (karu = they pierced). DSS 4QPsa reads 'they pierced' — supports NT fulfillment interpretation."
+    },
+    {
+      "reference": "Genesis 6:1-4",
+      "hebrew": "וַיְהִי כִּי-הֵחֵל הָאָדָם לָרֹב עַל-פְּנֵי הָאֲדָמָה וּבָנוֹת יֻלְּדוּ לָהֶם",
+      "english": "When human beings began to increase in number on the earth and daughters were born to them...",
+      "tradition": "MT, LXX reads 'angels of God' (hoi angeloi tou theou) — preserving the original 'sons of God' = supernatural beings interpretation.",
+      "significance": "The Watcher narrative — fallen angels (sons of God / Nephilim account). 1 Enoch, Jubilees, and DSS expand this narrative significantly.",
+      "restoration_notes": "RESTORATION: 'Sons of God' (בְּנֵי הָאֱלֹהִים) in Genesis 6 refers to angelic beings (cf. Job 1:6, 2:1, 38:7). This is the foundational Watcher text. The corruption-through-Watcher framework originates here."
+    },
+    {
+      "reference": "Exodus 20:8-10",
+      "hebrew": "זָכוֹר אֶת-יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ",
+      "english": "Remember the Sabbath day by keeping it holy.",
+      "tradition": "MT 'zakhor' (remember). Deut 5:12 MT 'shamor' (observe/guard). LXX renders both as 'observe'. No manuscript supports Sunday transfer.",
+      "significance": "The fourth commandment mandates the SEVENTH day (Saturday), not the first. No biblical text transfers Sabbath to Sunday — this is purely post-biblical tradition.",
+      "restoration_notes": "RESTORATION: Sunday worship originated with Emperor Constantine (321 CE) and Gentile anti-Judaism — NOT from Torah or Yeshua's teaching."
+    },
+    {
+      "reference": "Leviticus 23:1-4",
+      "hebrew": "וַיְדַבֵּר יְהוָה אֶל-מֹשֶׁה לֵּאמֹר דַּבֵּר אֶל-בְּנֵי יִשְׂרָאֵל",
+      "english": "YHWH spoke to Moses, saying: Speak to the Israelites and say to them: These are my appointed festivals...",
+      "tradition": "MT, LXX, SP — all manuscript traditions agree on this passage completely.",
+      "significance": "God's SEVEN appointed festivals (מוֹעֲדִים moadim) are eternal. Christmas and Easter replace Passover/Pentecost — pagan substitution.",
+      "restoration_notes": "RESTORATION: God's calendar in Lev 23 is non-negotiable. Passover → Yeshua's death. First Fruits → Yeshua's resurrection. Pentecost → Holy Spirit outpouring. All fulfilled by Messiah."
+    },
+    {
+      "reference": "Daniel 12:2-3",
+      "hebrew": "וְרַבִּים מִיְּשֵׁנֵי אַדְמַת-עָפָר יָקִיצוּ אֵלֶּה לְחַיֵּי עוֹלָם",
+      "english": "Multitudes who sleep in the dust of the earth will awake: some to everlasting life, others to shame and everlasting contempt.",
+      "tradition": "MT, confirmed in 4QDan(a) DSS. LXX Theodotion closely follows MT.",
+      "significance": "The clearest Tanakh text teaching bodily RESURRECTION — not immortal soul. Those 'sleeping in the dust' WAKE UP — this is physical resurrection, not souls going to heaven at death.",
+      "restoration_notes": "RESTORATION: This destroys the immortal soul doctrine. The dead are 'sleeping' (unconscious) until resurrection. Plato's immortal soul is Greek philosophy — Daniel 12 is Hebrew truth."
+    },
+    {
+      "reference": "Micah 6:8",
+      "hebrew": "הִגִּיד לְךָ אָדָם מַה-טּוֹב וּמָה-יְהוָה דּוֹרֵשׁ מִמְּךָ כִּי אִם-עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד",
+      "english": "He has shown you, O mortal, what is good. And what does YHWH require of you? To act justly and to love mercy and to walk humbly with your God.",
+      "tradition": "MT, LXX — identical. No significant variant.",
+      "significance": "The prophetic summary of true religion: justice, mercy, humility. Not ritual, not fear, not hierarchy — but relationship and ethical living.",
+      "restoration_notes": "This verse exposes fear-based and ritual-based religion as contrary to YHWH's actual requirements."
+    }
+  ],
+  "word_studies": {
+    "elohim": {
+      "hebrew": "אֱלֹהִים",
+      "strongs": "H430",
+      "standard_translation": "God / gods",
+      "restored_meaning": "The ONE God of supreme power and majesty. Plural of majesty (like 'waters' for a vast body), NOT a plural of persons. Used ~2600x in OT, overwhelmingly with SINGULAR verbs — proving grammatical majesty plural, not numerical plurality.",
+      "corruption_note": "CORRUPTION: Trinitarians claim Elohim = three persons. RESTORATION: 2,500+ singular verbs with Elohim demolish this claim."
+    },
+    "echad": {
+      "hebrew": "אֶחָד",
+      "strongs": "H259",
+      "standard_translation": "One",
+      "restored_meaning": "Absolute unity or composite unity depending on context. In Deut 6:4 (Shema), echad declares the ABSOLUTE UNITY of YHWH. Some claim echad allows plurality (composite one). This is disputed. The context of Deut 6:4 is monotheistic confession — no plurality implied.",
+      "corruption_note": "CORRUPTION: Trinitarians say echad proves Trinity (composite one). RESTORATION: Deut 6:4 is a DENIAL of plurality — the context is 'don't worship multiple gods.'"
+    },
+    "olam": {
+      "hebrew": "עוֹלָם",
+      "strongs": "H5769",
+      "standard_translation": "Eternal / forever / everlasting",
+      "restored_meaning": "'Age-lasting' or 'long duration' — beyond the horizon of time. Context determines whether truly eternal or age-limited. Critical for understanding 'eternal punishment' texts — may mean 'age-lasting punishment' not 'endless conscious torment.'",
+      "corruption_note": "CORRUPTION: Translating olam as 'eternal' in every context supports eternal hell doctrine. RESTORATION: Examine context — Exod 21:6 'forever' clearly does NOT mean endless."
+    },
+    "sheol": {
+      "hebrew": "שְׁאוֹל",
+      "strongs": "H7585",
+      "standard_translation": "Hell / grave / pit",
+      "restored_meaning": "The place of the dead — a realm where the dead 'sleep' or exist without consciousness. NOT a place of conscious torment. All people go to Sheol at death (righteous and wicked). The Greek 'Hades' was wrongly equated with a place of torment.",
+      "corruption_note": "CORRUPTION: Sheol translated 'hell' (KJV 31x) imports Greek Hades/Tartarus torment concept. RESTORATION: Sheol = the grave/realm of the dead. Conscious torment is Greek, not Hebrew."
+    },
+    "nephesh": {
+      "hebrew": "נֶפֶשׁ",
+      "strongs": "H5315",
+      "standard_translation": "Soul / life / person / creature",
+      "restored_meaning": "The whole living being — body + breath of life = nephesh. A person IS a nephesh, not that a person HAS a soul. Nephesh can die (Num 6:6; Lev 19:28). It is not immortal in itself.",
+      "corruption_note": "CORRUPTION: 'Immortal soul' is Plato (Phaedo), not Genesis. RESTORATION: Humans are holistic beings — nephesh = whole person. At death, nephesh ceases until resurrection (Dan 12:2)."
+    },
+    "ruach": {
+      "hebrew": "רוּחַ",
+      "strongs": "H7307",
+      "standard_translation": "Spirit / wind / breath",
+      "restored_meaning": "Wind, breath, or the animating spirit/force of God. Ruach Elohim = the Spirit/Breath of God — God's divine energy and presence. NOT a separate 'Third Person' of Trinity. In Hebrew, ruach is feminine gender.",
+      "corruption_note": "CORRUPTION: Ruach personified as 'Third Person of Trinity.' RESTORATION: Ruach haQodesh = God's holy breath/power/presence — God Himself acting."
+    },
+    "chesed": {
+      "hebrew": "חֶסֶד",
+      "strongs": "H2617",
+      "standard_translation": "Lovingkindness / mercy / steadfast love",
+      "restored_meaning": "Covenant faithfulness expressed as loyal love. The most important attribute of YHWH — not wrath or judgment. Exod 34:6-7: chesed mentioned TWICE, judgment mentioned ONCE. God's foundational character is love, not anger.",
+      "corruption_note": "Fear-based religion underemphasizes chesed, overemphasizes divine wrath. RESTORATION: YHWH's own self-description in Exod 34:6-7 leads with chesed."
+    },
+    "mashiach": {
+      "hebrew": "מָשִׁיחַ",
+      "strongs": "H4899",
+      "standard_translation": "Messiah / Anointed One",
+      "restored_meaning": "The divinely anointed king, priest, or prophet. In eschatological context: the ultimate Anointed One who fulfills all Torah prophecies. Applied to Yeshua (Jesus) based on cumulative fulfillment.",
+      "corruption_note": "No significant corruption in the word itself. RESTORATION: Apply comprehensive Messianic pattern to Yeshua's fulfillment."
+    }
+  }
+}
