@@ -71,4 +71,11 @@ var TewahedoTheology = []TewahedoPosition{
 		WesternContrast: "Western Christianity (especially post-medieval) emphasizes immediate heaven/hell at death. The 'sleep' metaphor is de-emphasized. The Ethiopian tradition's preservation of 1 Enoch keeps the 'sleep until resurrection' theology front and center.",
 		IAMAlignment: "STRONG — IAM identifies the immortal soul doctrine as a Platonic Greek corruption imported into Christianity. Ethiopian theology, grounded in 1 Enoch's explicit 'arise from sleep' language, independently preserves the biblical death-as-sleep model.",
 	},
+	{
+		Topic: "Eschatology and Day of YHWH",
+		Position: "Ethiopian eschatology emphasizes: (1) bodily resurrection of ALL the dead, (2) a final judgment presided over by the Son of Man (1 Enoch 62), (3) cosmic destruction of evil including the fallen Watchers (1 Enoch 10), (4) restoration of the earth — not escape to heaven. The Ge'ez Enoch provides the most detailed pre-Christian eschatological framework in any canonical text, including the 'Apocalypse of Weeks' (1 Enoch 91-93) which divides history into ten periods culminating in the eternal judgment.",
+		BiblicalBasis: "1 Enoch 51:1-2 (earth/Sheol give back the dead), 1 Enoch 62:5 (Son of Man on judgment throne), 1 Enoch 91:12-17 (Apocalypse of Weeks), Daniel 12:2, Isaiah 24-27 (Little Apocalypse), Joel 2:30-32 (Day of YHWH signs), Zephaniah 1:14-18 (great Day of YHWH)",
+		WesternContrast: "Western Christianity developed (1) the 'rapture' doctrine (19th century, Darby/Scofield — no ancient basis), (2) immediate heaven/hell at death rather than resurrection, (3) disembodied eternal existence rather than restored earth. The Ethiopian framework — grounded in 1 Enoch — preserves the ancient Hebrew pattern: the faithful REMAIN, the earth is RENEWED, the dead RISE in bodies.",
+		IAMAlignment: "STRONG — IAM's eschatology aligns with the Ethiopian/Enochic framework: covenant judgment (Isaiah 24:5 — earth judged for Torah violation), bodily resurrection (Daniel 12:2, 1 Enoch 91:10), Day of YHWH tied to appointed times (Yom Teruah/Yom Kippur as prophetic types), and NO rapture escape. The Ethiopian preservation of 1 Enoch's eschatology provides the fullest ancient witness to the end-times pattern that Western Christianity lost.",
+	},
 }

@@ -105,7 +105,7 @@ type DSSTheme struct {
 
 type DSSDB struct {
 	Scrolls  map[string]DSSScroll `json:"scrolls"`
-	Variants []DSSVariant         `json:"textual_variants"`
+	Variants []DSSVariant         `json:"variants"`
 	Themes   []DSSTheme           `json:"thematic_findings"`
 }
 

@@ -47,7 +47,19 @@ func min(a, b int) int {
 	return b
 }
 
+var isAgent bool
+
 func main() {
+	for _, arg := range os.Args[1:] {
+		if arg == "--agent" || arg == "-agent" {
+			isAgent = true
+		}
+	}
+	if isAgent {
+		runAgent()
+		return
+	}
+
 	addr := os.Getenv("IAM_ADDR")
 	if addr == "" {
 		addr = ":8760"
@@ -289,16 +301,54 @@ func main() {
 
 	// iam_theme_explore — explore restoration themes
 	s.AddTool(mcp.NewTool("iam_theme_explore",
-		mcp.WithDescription("Explore IAM restoration themes: watcher, monotheism, sabbath, resurrection, appointed_times, calendar, corruption. Returns evidence from all traditions."),
-		mcp.WithString("theme", mcp.Required(), mcp.Description("Theme: watcher, monotheism, sabbath, resurrection, appointed_times, calendar, corruption")),
+		mcp.WithDescription("Explore IAM restoration themes: watcher, monotheism, sabbath, resurrection, appointed_times, calendar, corruption, eschatology, day_of_the_lord, judgment. Returns evidence from all traditions."),
+		mcp.WithString("theme", mcp.Required(), mcp.Description("Theme: watcher, monotheism, sabbath, resurrection, appointed_times, calendar, corruption, eschatology, day_of_the_lord, judgment")),
 	), func(ctx context.Context, req mcp.CallToolRequest) (*mcp.CallToolResult, error) {
 		theme := fold(argString(req, "theme"))
 		result := map[string]any{"theme": theme}
 
+		// Expand eschatology aliases so they also match "judgment", "day" content
+		searchTerms := []string{theme}
+		if strings.Contains(theme, "eschatol") || strings.Contains(theme, "day_of") || strings.Contains(theme, "end_time") {
+			searchTerms = append(searchTerms, "judgment", "day of yhwh", "eschatol", "resurrection", "day of the lord")
+		}
+
+		matchesAny := func(text string) bool {
+			lower := fold(text)
+			for _, t := range searchTerms {
+				if strings.Contains(lower, t) {
+					return true
+				}
+			}
+			return false
+		}
+
+		// Tanakh passages
+		var tanakhHits []TanakhPassage
+		for _, p := range tanakhData.Passages {
+			if matchesAny(p.Reference + p.English + p.Significance + p.RestorationNotes) {
+				tanakhHits = append(tanakhHits, p)
+			}
+		}
+		if len(tanakhHits) > 0 {
+			result["tanakh"] = tanakhHits
+		}
+
+		// Tanakh word studies
+		var wordHits []map[string]any
+		for name, w := range tanakhData.Words {
+			if matchesAny(name + w.Hebrew + w.StandardTranslation + w.RestoredMeaning + w.CorruptionNote) {
+				wordHits = append(wordHits, map[string]any{"word": name, "study": w})
+			}
+		}
+		if len(wordHits) > 0 {
+			result["word_studies"] = wordHits
+		}
+
 		// DSS themes
 		var dssThemes []DSSTheme
 		for _, t := range dssData.Themes {
-			if strings.Contains(fold(t.Theme+t.Description), theme) {
+			if matchesAny(t.Theme + t.Description) {
 				dssThemes = append(dssThemes, t)
 			}
 		}
@@ -310,7 +360,7 @@ func main() {
 		var enochHits []map[string]any
 		for _, s := range EnochSections {
 			for _, p := range s.KeyPassages {
-				if strings.Contains(fold(p.Framework), theme) {
+				if matchesAny(p.Framework + p.Content) {
 					enochHits = append(enochHits, map[string]any{
 						"section": s.Name, "passage": p,
 					})
@@ -323,14 +373,14 @@ func main() {
 
 		// Jubilees themes
 		for _, t := range JubileesThemes {
-			if strings.Contains(fold(t.Name), theme) {
+			if matchesAny(t.Name) {
 				result["jubilees"] = t
 			}
 		}
 
 		// Tewahedo positions
 		for _, t := range TewahedoTheology {
-			if strings.Contains(fold(t.Topic+t.IAMAlignment), theme) {
+			if matchesAny(t.Topic + t.IAMAlignment) {
 				result["tewahedo"] = t
 			}
 		}
@@ -434,15 +484,28 @@ func main() {
 		})), nil
 	})
 
-	sse := server.NewSSEServer(s, server.WithBaseURL(baseURL))
-	log.Printf("IAM MCP %s | Go | 13 tools | 5 traditions | SSE %s", version, addr)
+	transport := os.Getenv("IAM_TRANSPORT")
+	if transport == "" {
+		transport = "stdio"
+	}
+
+	log.SetOutput(os.Stderr)
+	log.Printf("IAM MCP %s | Go | 13 tools | 5 traditions | %s", version, transport)
 	log.Printf("  Hebrew Tanakh: %d books, %d passages, %d word studies", len(tanakhData.Books), len(tanakhData.Passages), len(tanakhData.Words))
 	log.Printf("  Septuagint LXX: %d variants, %d terms", len(lxxData.Variants), len(lxxData.Terms))
 	log.Printf("  Dead Sea Scrolls: %d scrolls, %d variants, %d themes", len(dssData.Scrolls), len(dssData.Variants), len(dssData.Themes))
 	log.Printf("  Aramaic Targum: %d documents, %d passages, %d Memra studies", len(targumData.Documents), len(targumData.Passages), len(targumData.Memra))
 	log.Printf("  Ethiopian Ge'ez: %d canon books, %d Enoch sections, %d Jubilees themes, %d Tewahedo positions", len(EthiopicCanon), len(EnochSections), len(JubileesThemes), len(TewahedoTheology))
 
-	if err := sse.Start(addr); err != nil {
-		log.Fatal(err)
+	if transport == "sse" {
+		sse := server.NewSSEServer(s, server.WithBaseURL(baseURL))
+		if err := sse.Start(addr); err != nil {
+			log.Fatal(err)
+		}
+	} else {
+		stdio := server.NewStdioServer(s)
+		if err := stdio.Listen(context.Background(), os.Stdin, os.Stdout); err != nil {
+			log.Fatal(err)
+		}
 	}
 }

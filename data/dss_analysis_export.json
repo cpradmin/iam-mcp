@@ -11,7 +11,7 @@
       "Pre-Masoretic Evidence": 2,
       "Supports Restoration Reading": 3
     },
-    "thematic_findings": 7
+    "thematic_findings": 8
   },
   "restoration_report": {
     "title": "DSS Restoration Validation Report",
@@ -292,6 +292,12 @@
       "source": "4QPseudo-Ezekiel, 4QInstruction, Thanksgiving Hymns",
       "finding": "Multiple DSS texts reflect resurrection hope consistent with Daniel 12. The dead are described as sleeping until divine awakening. No DSS text promotes the Platonic immortal soul ascending to heaven at death.",
       "significance": "CONFIRMS: Hebrew resurrection theology (sleep → awaken) is the authentic tradition. The immortal soul ascending to heaven at death is Greek/Platonic, not Jewish/biblical. Bodily resurrection at the end of the age is the consistent Hebrew hope."
+    },
+    {
+      "topic": "Eschatology and Day of YHWH",
+      "source": "1QM (War Scroll), 4QFlorilegium, 4QpIsaiah, 1QHa (Thanksgiving Hymns), 11QMelchizedek",
+      "finding": "The Qumran community had a highly developed eschatology centered on the final cosmic war between the Sons of Light and Sons of Darkness (1QM). 4QFlorilegium interprets 2 Samuel 7 and Psalm 1-2 as end-times prophecies. 11QMelchizedek describes a heavenly figure executing end-times judgment and proclaiming liberty (Jubilee) — connected to Isaiah 61 and Daniel 9. The 'Day of YHWH' was understood as a specific, imminent, Torah-rooted judgment event — not a vague 'end of the world.'",
+      "significance": "CONFIRMS that Second Temple eschatology was (1) rooted in Torah covenant judgment — the Day comes because the covenant is broken, (2) connected to God's appointed times — especially the Jubilee cycle and Day of Atonement, (3) involving bodily resurrection and cosmic warfare — not 'souls going to heaven,' and (4) expecting a messianic deliverer who executes YHWH's judgment. The 'rapture' concept is entirely absent from all DSS eschatology. The War Scroll describes the faithful REMAINING ON EARTH and fighting alongside angels — the opposite of being 'taken away.'"
     }
   ]
 }

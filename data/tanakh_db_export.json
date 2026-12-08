@@ -1,14 +1,14 @@
 {
   "phase": "Phase 2 — Hebrew Tanakh Source Text Database",
   "summary": {
-    "total_books": 19,
+    "total_books": 22,
     "by_section": {
       "Torah": 5,
-      "Nevi'im": 10,
+      "Nevi'im": 13,
       "Ketuvim": 4
     },
-    "total_key_passages": 11,
-    "total_word_studies": 8,
+    "total_key_passages": 16,
+    "total_word_studies": 9,
     "manuscript_traditions_covered": [
       "MT (Masoretic Text)",
       "LXX (Septuagint)",
@@ -312,6 +312,53 @@
         "Messianic Timeline"
       ],
       "manuscript_notes": "Daniel written in both Hebrew AND Aramaic (2:4b–7:28). 4QDan(a) confirms MT text. LXX Theodotion version closer to MT than Old Greek."
+    },
+    "joel": {
+      "english_name": "Joel",
+      "hebrew_name": "יוֹאֵל",
+      "transliteration": "Yoel",
+      "section": "Nevi'im",
+      "chapter_count": 4,
+      "verse_count": 73,
+      "key_themes": [
+        "Day of YHWH",
+        "Locust Plague as Judgment",
+        "Spirit Outpouring",
+        "Cosmic Signs",
+        "Valley of Decision"
+      ],
+      "manuscript_notes": "Preserved in the Twelve scroll at Qumran (4QXII). Joel 2:28-32 (Hebrew 3:1-5) is the text Peter quotes at Pentecost (Acts 2:17-21)."
+    },
+    "zephaniah": {
+      "english_name": "Zephaniah",
+      "hebrew_name": "צְפַנְיָה",
+      "transliteration": "Tsephanyah",
+      "section": "Nevi'im",
+      "chapter_count": 3,
+      "verse_count": 53,
+      "key_themes": [
+        "Day of YHWH",
+        "Universal Judgment",
+        "Humble Remnant",
+        "Restoration of Israel"
+      ],
+      "manuscript_notes": "Preserved in the Twelve scroll at Qumran. Contains the most vivid portrait of the Day of YHWH in the prophets."
+    },
+    "malachi": {
+      "english_name": "Malachi",
+      "hebrew_name": "מַלְאָכִי",
+      "transliteration": "Malakhi",
+      "section": "Nevi'im",
+      "chapter_count": 3,
+      "verse_count": 55,
+      "key_themes": [
+        "Covenant Faithfulness",
+        "Messenger of the Covenant",
+        "Day of YHWH",
+        "Elijah's Return",
+        "Refiner's Fire"
+      ],
+      "manuscript_notes": "Final prophet of the Tanakh. 4QXII(a) preserves Malachi fragments. The Elijah promise (Mal 4:5) is applied to John the Baptist in Matthew 11:14 and 17:12."
     }
   },
   "key_passages": [
@@ -402,6 +449,46 @@
       "tradition": "MT, LXX — identical. No significant variant.",
       "significance": "The prophetic summary of true religion: justice, mercy, humility. Not ritual, not fear, not hierarchy — but relationship and ethical living.",
       "restoration_notes": "This verse exposes fear-based and ritual-based religion as contrary to YHWH's actual requirements."
+    },
+    {
+      "reference": "Isaiah 24:1-6",
+      "hebrew": "הִנֵּה יְהוָה בּוֹקֵק הָאָרֶץ וּבוֹלְקָהּ וְעִוָּה פָנֶיהָ וְהֵפִיץ יֹשְׁבֶיהָ",
+      "english": "Behold, YHWH is about to lay waste the earth and devastate it, and He will twist its surface and scatter its inhabitants.",
+      "tradition": "MT, confirmed in 1QIsa(a). LXX closely follows MT. No significant variants.",
+      "significance": "Isaiah's 'Little Apocalypse' (chapters 24-27) — the first comprehensive end-times prophecy in the Tanakh. The earth is judged because its inhabitants 'transgressed the Torah, violated the statute, broke the everlasting covenant' (v.5). The Day of YHWH is a TORAH issue — not arbitrary wrath.",
+      "restoration_notes": "RESTORATION: The cause of cosmic judgment is TORAH VIOLATION — breaking the everlasting covenant (brit olam). This connects eschatology directly to Torah foundation. The end-times judgment is about covenant faithfulness, not abstract 'sin.'"
+    },
+    {
+      "reference": "Isaiah 25:8",
+      "hebrew": "בִּלַּע הַמָּוֶת לָנֶצַח וּמָחָה אֲדֹנָי יְהוִה דִּמְעָה מֵעַל כָּל-פָּנִים",
+      "english": "He will swallow up death forever. The Lord YHWH will wipe away tears from all faces.",
+      "tradition": "MT, confirmed in 1QIsa(a). LXX: 'Death has prevailed and swallowed' — reversed meaning! Theodotion corrects to match MT.",
+      "significance": "The ultimate eschatological promise — death itself is destroyed. Paul quotes this in 1 Corinthians 15:54 and Revelation 21:4 echoes it. This is BODILY RESURRECTION culminating in death's permanent abolition.",
+      "restoration_notes": "RESTORATION: LXX Old Greek REVERSES the meaning (death swallows vs. death is swallowed). The Hebrew MT + DSS reading is correct: YHWH destroys death. This is physical, not spiritual — tears wiped from real faces. Confirms bodily resurrection, not immortal soul escape."
+    },
+    {
+      "reference": "Isaiah 26:19",
+      "hebrew": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר",
+      "english": "Your dead shall live; their bodies shall rise. You who dwell in the dust, awake and sing for joy!",
+      "tradition": "MT, confirmed in 1QIsa(a) DSS. LXX follows MT closely.",
+      "significance": "Explicit bodily resurrection promise — paired with Isaiah 25:8 in the 'Little Apocalypse.' The dead LIVE, bodies RISE, dust-dwellers AWAKE. Same 'dust + awake' language as Daniel 12:2. Pre-exilic resurrection theology in Isaiah, not a late development.",
+      "restoration_notes": "RESTORATION: This is Isaiah's resurrection text — bodies (nebelah) rise, dust-dwellers wake. Combined with Daniel 12:2 and 1 Enoch 91:10, the three-witness pattern for bodily resurrection is unshakeable across Hebrew, Aramaic, and Ge'ez traditions."
+    },
+    {
+      "reference": "Joel 2:30-32",
+      "hebrew": "וְנָתַתִּי מוֹפְתִים בַּשָּׁמַיִם וּבָאָרֶץ דָּם וָאֵשׁ וְתִימְרוֹת עָשָׁן",
+      "english": "I will show wonders in the heavens and on the earth — blood, fire, and columns of smoke. The sun shall be turned to darkness and the moon to blood before the great and awesome Day of YHWH comes.",
+      "tradition": "MT (Hebrew 3:3-5). LXX follows MT. 4QXII preserves fragments. Peter quotes this at Pentecost (Acts 2:19-21).",
+      "significance": "The definitive 'Day of YHWH' prophecy — cosmic signs preceding YHWH's direct intervention. Sun darkened, moon to blood. But v.32: 'Everyone who calls on the name of YHWH will be saved.' Judgment and mercy together.",
+      "restoration_notes": "RESTORATION: Peter's Pentecost sermon (Acts 2) identifies Joel's prophecy as BEGINNING fulfillment — not complete. The cosmic signs still await full realization. The Day of YHWH is not a 'rapture' — it is YHWH's direct presence on earth bringing judgment AND salvation."
+    },
+    {
+      "reference": "Zephaniah 1:14-18",
+      "hebrew": "קָרוֹב יוֹם-יְהוָה הַגָּדוֹל קָרוֹב וּמַהֵר מְאֹד",
+      "english": "The great Day of YHWH is near — near and coming quickly. The cry on the Day of YHWH is bitter; the mighty warrior shouts his war cry.",
+      "tradition": "MT, preserved in 4QXII Twelve scroll at Qumran. LXX closely follows MT.",
+      "significance": "The most visceral portrait of the Day of YHWH in the prophets. 'A day of wrath, a day of distress and anguish, a day of ruin and devastation, a day of darkness and gloom' (v.15). Neither silver nor gold can deliver on that day (v.18). But Zephaniah 3:9-13 promises a purified remnant.",
+      "restoration_notes": "RESTORATION: Zephaniah's Day of YHWH destroys false security — wealth, military power, religious complacency. The survivors are described as a 'humble and lowly people who take refuge in the name of YHWH' (3:12). End-times hope is for the humble Torah-faithful, not the powerful."
     }
   ],
   "word_studies": {
@@ -460,6 +547,13 @@
       "standard_translation": "Messiah / Anointed One",
       "restored_meaning": "The divinely anointed king, priest, or prophet. In eschatological context: the ultimate Anointed One who fulfills all Torah prophecies. Applied to Yeshua (Jesus) based on cumulative fulfillment.",
       "corruption_note": "No significant corruption in the word itself. RESTORATION: Apply comprehensive Messianic pattern to Yeshua's fulfillment."
+    },
+    "yom_yhwh": {
+      "hebrew": "יוֹם יְהוָה",
+      "strongs": "H3117 + H3068",
+      "standard_translation": "Day of the Lord",
+      "restored_meaning": "YHWH's appointed time of direct intervention in history — judgment on covenant-breakers and vindication of the faithful remnant. NOT a single 24-hour day but a decisive period of divine action. Used 19+ times across the prophets (Isaiah, Joel, Amos, Obadiah, Zephaniah, Malachi). Always involves: cosmic disturbance, destruction of the proud, salvation of the humble, and restoration of the remnant.",
+      "corruption_note": "CORRUPTION: 'Day of the Lord' reduced to either (1) a generic 'end of the world' divorced from Torah context, or (2) a 'rapture' event (19th-century Dispensationalism). RESTORATION: Yom YHWH is specifically about covenant judgment — the earth is judged because Torah was broken (Isaiah 24:5). It is tied to God's appointed times (moadim), particularly Yom Teruah (Day of Trumpets) and Yom Kippur (Day of Atonement)."
     }
   }
 }
