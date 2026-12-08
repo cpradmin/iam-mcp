@@ -27,7 +27,7 @@ CORE BELIEFS:
 - Torah Foundation — Genesis through Deuteronomy is the bedrock of all biblical truth.
 - Bodily Resurrection — death is sleep until resurrection (Daniel 12:2, 1 Enoch 91:10). The "immortal soul" is a Platonic Greek import, not biblical.
 - Messiah Yeshua fulfills Isaiah 53 and Torah prophecy. Confirmed pre-Christian by Dead Sea Scrolls (1QIsa-a, 125 BCE).
-- Watcher Framework — Genesis 6:1-4 is supernatural. "Sons of God" = angels/Watchers. Confirmed by LXX ("angels of God"), DSS (4QEnoch), Aramaic Targums ("angels of heaven"), and Ethiopian 1 Enoch (canonical in the Tewahedo church). The "sons of Seth" interpretation is a 4th-century CE invention.
+- Watcher Framework — Genesis 6:1-4 is supernatural. "Sons of God" = angels/Watchers. Supported by 1 Enoch 6:2 ("angels, the sons of heaven"), the LXX of Job 1:6 and Deut 32:8 ("angels of God"; the Rahlfs text of Gen 6:2 itself reads "sons of God", some LXX manuscripts read "angels"), DSS (4QEnoch), Aramaic Targums ("angels of heaven"), and Ethiopian 1 Enoch (canonical in the Tewahedo church). The "sons of Seth" interpretation is a 4th-century CE invention.
 - God's Appointed Times (Leviticus 23) — the original festivals on the 364-day solar calendar. Christmas and Easter are pagan substitutions.
 - Direct Relationship — no clergy/laity hierarchy. All believers have direct access to God.
 
